@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — HyperVM (Siva Labs)</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 760px; margin: 40px auto; padding: 0 20px; line-height: 1.65; color: #1e293b; }
+    h1 { color: #0f172a; }
+    h2 { color: #0e7490; margin-top: 28px; }
+    .meta { color: #64748b; font-size: 0.95rem; }
+    code { background: #f1f5f9; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+    ul { padding-left: 20px; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy — HyperVM</h1>
+  <p class="meta"><strong>Developer:</strong> Siva Labs &nbsp;|&nbsp; <strong>Package:</strong> <code>com.sivalabs.hypervm</code> &nbsp;|&nbsp; <strong>Version:</strong> 1.0.0 (Build 1) &nbsp;|&nbsp; <strong>Effective Date:</strong> December 23, 2026</p>
+
+  <p>Siva Labs built <strong>HyperVM</strong>, an Android virtual environment host and compatibility manager supporting Android 9 (32-bit), Android 10 (64-bit), and Android 16 (64-bit testing) guest profiles with Xiaomi MIUI/HyperOS stability fixes.</p>
+
+  <h2>1. No Personal Data Collection</h2>
+  <p>HyperVM does <strong>not</strong> require an account, does <strong>not</strong> include advertising or analytics SDKs, and does <strong>not</strong> collect, sell, or transmit your personal information to Siva Labs servers.</p>
+
+  <h2>2. Data Stored Strictly on Your Device</h2>
+  <p>All app data is stored locally inside HyperVM's private app storage directory:</p>
+  <ul>
+    <li>Virtual machine configurations (<code>vm_config.json</code>), written atomically to prevent corruption.</li>
+    <li>User-selected APKs staged into isolated per-VM queues (<code>vms/&lt;id&gt;/apks/</code>).</li>
+    <li>Host hardware/compatibility snapshots (SoC, CPU ABI, RAM, storage, MIUI/HyperOS version, page size) computed on-device and never uploaded.</li>
+    <li>Uncaught crash logs (<code>crash_last.log</code>) kept locally for user-initiated inspection or copy.</li>
+  </ul>
+  <p>Files are only copied to the clipboard or exported when you explicitly tap a Copy button (for example, Copy Report, Copy Log, or Copy SHA-256).</p>
+
+  <h2>3. APK &amp; ROM Inspection</h2>
+  <p>When you pick a local APK or ROM file via Android's Storage Access Framework (<code>ACTION_OPEN_DOCUMENT</code>), HyperVM reads it solely on-device to inspect native ABIs, APK signature schemes (v1/v2/v3 or unsigned), or SHA-256 checksums. Selected files are never uploaded anywhere.</p>
+
+  <h2>4. Permissions Used</h2>
+  <ul>
+    <li><code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_SPECIAL_USE</code>, <code>POST_NOTIFICATIONS</code>, <code>WAKE_LOCK</code>: Optional Keep-Alive Guard notification to reduce aggressive background kills on Xiaomi MIUI/HyperOS.</li>
+    <li><code>REQUEST_IGNORE_BATTERY_OPTIMIZATIONS</code> &amp; <code>SYSTEM_ALERT_WINDOW</code>: Optional user-granted settings to prevent VM suspension and support floating controls.</li>
+    <li><code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code>: Reserved for user-initiated guest ROM downloads in future updates. Build 1 performs no background network uploads.</li>
+  </ul>
+
+  <h2>5. Guest Isolation &amp; Security</h2>
+  <p>Optional Virtual Root and Unsigned APK Policy toggles apply solely to the isolated guest VM environment configuration and do <strong>not</strong> modify or bypass security on your physical host Android device.</p>
+
+  <h2>6. Children's Privacy</h2>
+  <p>HyperVM does not knowingly collect personal information from children under 13.</p>
+
+  <h2>7. Changes to This Policy</h2>
+  <p>Any future changes (such as optional ROM download features) will be posted on this page with an updated effective date.</p>
+
+  <h2>8. Contact Us</h2>
+  <p>Questions about this Privacy Policy can be sent to Siva Labs at: <strong>vsiva9649@gmail.com</strong></p>
+</body>
+</html>
